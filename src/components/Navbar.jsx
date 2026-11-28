@@ -12,11 +12,9 @@ export default function Navbar({ currentView = "home", setCurrentView }) {
   };
 
   const findSectionElement = (sectionKey) => {
-    // 1. Pehle direct id se check karo
     const directById = document.getElementById(sectionKey);
     if (directById) return directById;
 
-    // 2. Agar id nahi mila toh heading text se section dhoondho
     const headings = Array.from(document.querySelectorAll("h1, h2, h3"));
     const searchMap = {
       about: ["about"],
@@ -91,7 +89,7 @@ export default function Navbar({ currentView = "home", setCurrentView }) {
           </div>
         </button>
 
-        {/* Desktop Nav: Home -> About -> Announcements -> Facilities -> Gallery -> History & Tribute */}
+        {/* Desktop Nav: Home -> About -> Announcements -> Facilities -> Gallery */}
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
           <button
             type="button"
@@ -130,23 +128,13 @@ export default function Navbar({ currentView = "home", setCurrentView }) {
           <button
             type="button"
             onClick={() => navigateToView("gallery")}
-            className={`hover:text-[#fbbf24] cursor-pointer ${
-              currentView === "gallery" ? "text-[#fbbf24]" : "text-white"
-            }`}
-          >
-            Gallery
-          </button>
-
-          <button
-            type="button"
-            onClick={() => navigateToView("history")}
             className={`px-3.5 py-1.5 rounded-lg border border-[#fbbf24] font-semibold whitespace-nowrap cursor-pointer ${
-              currentView === "history"
+              currentView === "gallery"
                 ? "bg-[#fbbf24] text-[#064e3b]"
                 : "text-[#fbbf24] hover:bg-[#fbbf24] hover:text-[#064e3b]"
             }`}
           >
-            History &amp; Tribute
+            Gallery
           </button>
         </nav>
 
@@ -199,17 +187,9 @@ export default function Navbar({ currentView = "home", setCurrentView }) {
           <button
             type="button"
             onClick={() => navigateToView("gallery")}
-            className="block w-full text-left py-2 px-3 rounded-lg hover:bg-emerald-900 text-white cursor-pointer"
-          >
-            Gallery
-          </button>
-
-          <button
-            type="button"
-            onClick={() => navigateToView("history")}
             className="block w-full text-left py-2.5 px-3 rounded-lg bg-[#fbbf24] text-[#064e3b] font-semibold cursor-pointer"
           >
-            History &amp; Tribute
+            Gallery
           </button>
         </div>
       )}

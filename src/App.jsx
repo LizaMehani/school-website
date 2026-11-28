@@ -7,7 +7,6 @@ import About from './components/About';
 import Academics from './components/Academics';
 import Exams from './components/Exams';
 import Awards from './components/Awards';
-import History from './components/History';
 import Facilities from './components/Facilities';
 import Faculty from './components/Faculty';
 import WesternFamily from './components/WesternFamily';
@@ -42,13 +41,6 @@ export default function App() {
       {/* 2. Gallery View */}
       {currentView === 'gallery' && (
         <GalleryPage setCurrentView={setCurrentView} />
-      )}
-
-      {/* 3. History View */}
-      {currentView === 'history' && (
-        <div className="pt-10">
-          <History />
-        </div>
       )}
 
       <Footer setCurrentView={setCurrentView} />

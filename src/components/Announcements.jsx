@@ -22,7 +22,7 @@ export default function Announcements() {
         </div>
 
         {/* Centered Notice Card */}
-        <div className="bg-emerald-950/80 rounded-3xl p-5 sm:p-8 border-2 border-amber-400/40 shadow-2xl backdrop-blur-sm group hover:border-amber-400 transition duration-300 space-y-4">
+        <div className="bg-emerald-950/80 rounded-3xl p-5 sm:p-8 border-2 border-amber-400/40 shadow-2xl backdrop-blur-sm hover:border-amber-400 active:border-amber-400 active:scale-[0.99] transition-all duration-300 space-y-4">
           {/* Top Row: Badge + Heading */}
           <div className="flex flex-col-reverse sm:flex-row sm:items-start sm:justify-between gap-3">
             <h3 className="text-lg sm:text-2xl font-bold text-white flex items-start sm:items-center gap-2.5 leading-snug">

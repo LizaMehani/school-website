@@ -96,7 +96,7 @@ export default function Footer({ setCurrentView }) {
                   }}
                   className="hover:text-amber-300 transition cursor-pointer"
                 >
-                  History & Tribute
+                  
                 </button>
               </li>
             </ul>
